@@ -53,6 +53,9 @@ with persistent storage, networking, and ingress configuration.
     usage)
 
 ### How to Deploy
+``` bash
+kubectl create namespace jellyfin
+```
 
 ``` bash
 kubectl apply -f ./
